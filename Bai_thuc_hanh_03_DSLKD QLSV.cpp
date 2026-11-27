@@ -65,7 +65,7 @@ void insert_Tail(LList *L, Data x) {
     L->spt++;
 }
 
-Node* searchByID(LList L, int masv) {
+Node* search_ByID(LList L, int masv) {
     Node *p = L.pHead;
     while (p != NULL) {
         if (p->infor.masv == masv) {
@@ -250,7 +250,7 @@ int main() {
             case 3:
                 printf("Nhap Ma SV cua nut dung truoc: ");
                 scanf("%d", &tempID);
-                foundNode = searchByID(L, tempID);
+                foundNode = search_ByID(L, tempID);
                 if (foundNode != NULL) {
                     printf("Nhap thong tin sv moi can chen:\n");
                     nhap(&x);
@@ -281,7 +281,7 @@ int main() {
             case 7:
                 printf("Nhap Ma SV can tim: ");
                 scanf("%d", &tempID);
-                foundNode = searchByID(L, tempID);
+                foundNode = search_ByID(L, tempID);
                 if (foundNode != NULL) {
                     printf("Thong tin sinh vien:\n");
                     in(foundNode->infor);
